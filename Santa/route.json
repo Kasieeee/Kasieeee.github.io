@@ -1,0 +1,1179 @@
+{
+  "route": [
+    {
+      "city": "North Pole",
+      "latitude": 90.0,
+      "longitude": 0.0
+    },
+    {
+      "city": "Ulaanbaatar",
+      "latitude": 47.9077,
+      "longitude": 106.8832
+    },
+    { 
+      "city": "Tokyo",
+      "latitude": 35.6895,
+      "longitude": 139.6917
+    },
+    {
+      "city": "Krung Thep (Bangkok)",
+      "latitude": 13.722,
+      "longitude": 100.5252
+    },
+    {
+      "city": "Nay Pyi Taw",
+      "latitude": 19.745,
+      "longitude": 96.1297
+    },
+    {
+      "city": "Jakarta",
+      "latitude": -6.2118,
+      "longitude": 106.8416
+    },
+    {
+      "city": "Funafuti",
+      "latitude": -8.5189,
+      "longitude": 179.1991
+    },
+    {
+      "city": "Nuku'alofa",
+      "latitude": -21.1394,
+      "longitude": -175.2032
+    },
+    {
+      "city": "Wellington",
+      "latitude": -41.2866,
+      "longitude": 174.7756
+    },
+    {
+      "city": "Nauru",
+      "latitude": -0.5308,
+      "longitude": 166.9112
+    },
+    {
+      "city": "Honiara",
+      "latitude": -9.4333,
+      "longitude": 159.95
+    },
+    {
+      "city": "Papeete",
+      "latitude": -17.5333,
+      "longitude": -149.5667
+    },
+    {
+      "city": "Santiago",
+      "latitude": -33.4569,
+      "longitude": -70.6483
+    },
+    {
+      "city": "Kingston",
+      "latitude": 17.997,
+      "longitude": -76.7936
+    },
+    {
+      "city": "Quito",
+      "latitude": -0.2299,
+      "longitude": -78.525
+    },
+    {
+      "city": "St. John's",
+      "latitude": 17.1172,
+      "longitude": -61.8457
+    },
+    {
+      "city": "Kralendijk",
+      "latitude": 12.15,
+      "longitude": -68.2667
+    },
+    {
+      "city": "Tegucigalpa",
+      "latitude": 14.0818,
+      "longitude": -87.2068
+    },
+    {
+      "city": "Ciudad de M\u00e9xico (Mexico City)",
+      "latitude": 19.4273,
+      "longitude": -99.1419
+    },
+    {
+      "city": "Road Town",
+      "latitude": 18.4167,
+      "longitude": -64.6167
+    },
+    {
+      "city": "Willemstad",
+      "latitude": 12.1084,
+      "longitude": -68.9335
+    },
+    {
+      "city": "Philipsburg",
+      "latitude": 18.026,
+      "longitude": -63.0458
+    },
+    {
+      "city": "Charlotte Amalie",
+      "latitude": 18.3419,
+      "longitude": -64.9307
+    },
+    {
+      "city": "Hamilton",
+      "latitude": 32.2915,
+      "longitude": -64.778
+    },
+    {
+      "city": "Roseau",
+      "latitude": 15.3017,
+      "longitude": -61.3881
+    },
+    {
+      "city": "Nassau",
+      "latitude": 25.0582,
+      "longitude": -77.3431
+    },
+    {
+      "city": "Bogot\u00e1",
+      "latitude": 4.6097,
+      "longitude": -74.0818
+    },
+    {
+      "city": "Lima",
+      "latitude": -12.0432,
+      "longitude": -77.0282
+    },
+    {
+      "city": "Caracas",
+      "latitude": 10.488,
+      "longitude": -66.8792
+    },
+    {
+      "city": "Georgetown",
+      "latitude": 6.8045,
+      "longitude": -58.1553
+    },
+    {
+      "city": "Praia",
+      "latitude": 14.9215,
+      "longitude": -23.5087
+    },
+    {
+      "city": "Freetown",
+      "latitude": 8.484,
+      "longitude": -13.2299
+    },
+    {
+      "city": "Bangui",
+      "latitude": 4.3612,
+      "longitude": 18.555
+    },
+    {
+      "city": "Rabat",
+      "latitude": 34.0133,
+      "longitude": -6.8326
+    },
+    {
+      "city": "Port of Spain",
+      "latitude": 10.6662,
+      "longitude": -61.5166
+    },
+    {
+      "city": "Oranjestad",
+      "latitude": 12.524,
+      "longitude": -70.027
+    },
+    {
+      "city": "Fort-de-France",
+      "latitude": 14.6089,
+      "longitude": -61.0733
+    },
+    {
+      "city": "The Valley",
+      "latitude": 18.217,
+      "longitude": -63.0578
+    },
+    {
+      "city": "Belmopan",
+      "latitude": 17.25,
+      "longitude": -88.7667
+    },
+    {
+      "city": "San Jos\u00e9",
+      "latitude": 9.9278,
+      "longitude": -84.0807
+    },
+    {
+      "city": "Paramaribo",
+      "latitude": 5.8664,
+      "longitude": -55.1668
+    },
+    {
+      "city": "St.George's",
+      "latitude": 12.0564,
+      "longitude": -61.7485
+    },
+    {
+      "city": "Brades Estate",
+      "latitude": 16.7918,
+      "longitude": -62.2106
+    },
+    {
+      "city": "San Juan",
+      "latitude": 18.4663,
+      "longitude": -66.1057
+    },
+    {
+      "city": "Kingstown",
+      "latitude": 13.1587,
+      "longitude": -61.2248
+    },
+    {
+      "city": "Castries",
+      "latitude": 14.006,
+      "longitude": -60.991
+    },
+    {
+      "city": "San Salvador",
+      "latitude": 13.6894,
+      "longitude": -89.1872
+    },
+    {
+      "city": "George Town",
+      "latitude": 19.2866,
+      "longitude": -81.3744
+    },
+    {
+      "city": "Santo Domingo",
+      "latitude": 18.4896,
+      "longitude": -69.9018
+    },
+    {
+      "city": "La Habana (Havana)",
+      "latitude": 23.1195,
+      "longitude": -82.3785
+    },
+    {
+      "city": "Ciudad de Guatemala (Guatemala City)",
+      "latitude": 14.6127,
+      "longitude": -90.5307
+    },
+    {
+      "city": "Managua",
+      "latitude": 12.1328,
+      "longitude": -86.2504
+    },
+    {
+      "city": "Ciudad de Panam\u00e1 (Panama City)",
+      "latitude": 8.9958,
+      "longitude": -79.5196
+    },
+    {
+      "city": "Cayenne",
+      "latitude": 4.9333,
+      "longitude": -52.3333
+    },
+    {
+      "city": "Nouakchott",
+      "latitude": 18.0858,
+      "longitude": -15.9785
+    },
+    {
+      "city": "Bamako",
+      "latitude": 12.65,
+      "longitude": -8.0
+    },
+    {
+      "city": "Conakry",
+      "latitude": 9.5716,
+      "longitude": -13.6476
+    },
+    {
+      "city": "N'Djam\u00e9na",
+      "latitude": 12.1067,
+      "longitude": 15.0444
+    },
+    {
+      "city": "Abuja",
+      "latitude": 9.0574,
+      "longitude": 7.4898
+    },
+    {
+      "city": "Bucuresti (Bucharest)",
+      "latitude": 44.4328,
+      "longitude": 26.1043
+    },
+    {
+      "city": "Yerevan",
+      "latitude": 40.182,
+      "longitude": 44.5146
+    },
+    {
+      "city": "Al-Khartum (Khartoum)",
+      "latitude": 15.5518,
+      "longitude": 32.5324
+    },
+    {
+      "city": "Tbilisi",
+      "latitude": 41.6941,
+      "longitude": 44.8337
+    },
+    {
+      "city": "Helsinki",
+      "latitude": 60.1692,
+      "longitude": 24.9402
+    },
+    {
+      "city": "Chi\u015fin\u0103u",
+      "latitude": 47.0056,
+      "longitude": 28.8575
+    },
+    {
+      "city": "Oslo",
+      "latitude": 59.9127,
+      "longitude": 10.7461
+    },
+    {
+      "city": "St. Helier",
+      "latitude": 49.188,
+      "longitude": -2.1049
+    },
+    {
+      "city": "Andorra la Vella",
+      "latitude": 42.5078,
+      "longitude": 1.5211
+    },
+    {
+      "city": "Bruxelles-Brussel",
+      "latitude": 50.8467,
+      "longitude": 4.3499
+    },
+    {
+      "city": "K\u00f8benhavn (Copenhagen)",
+      "latitude": 55.6759,
+      "longitude": 12.5655
+    },
+    {
+      "city": "Al Kuwayt (Kuwait City)",
+      "latitude": 29.3697,
+      "longitude": 47.9783
+    },
+    {
+      "city": "Djibouti",
+      "latitude": 11.5877,
+      "longitude": 43.1447
+    },
+    {
+      "city": "Muqdisho (Mogadishu)",
+      "latitude": 2.0416,
+      "longitude": 45.3435
+    },
+    {
+      "city": "Addis Ababa",
+      "latitude": 9.025,
+      "longitude": 38.7469
+    },
+    {
+      "city": "Asmara",
+      "latitude": 15.3333,
+      "longitude": 38.9333
+    },
+    {
+      "city": "Abu Zaby (Abu Dhabi)",
+      "latitude": 24.4648,
+      "longitude": 54.3618
+    },
+    {
+      "city": "Dodoma",
+      "latitude": -6.1722,
+      "longitude": 35.7395
+    },
+    {
+      "city": "S\u00e3o Tom\u00e9",
+      "latitude": 0.3365,
+      "longitude": 6.7273
+    },
+    {
+      "city": "Abidjan",
+      "latitude": 5.3453,
+      "longitude": -4.0268
+    },
+    {
+      "city": "Accra",
+      "latitude": 5.556,
+      "longitude": -0.1969
+    },
+    {
+      "city": "El Aai\u00fan",
+      "latitude": 27.1532,
+      "longitude": -13.2014
+    },
+    {
+      "city": "Nuuk (Godth\u00e5b)",
+      "latitude": 64.1835,
+      "longitude": -51.7216
+    },
+    {
+      "city": "Saint-Pierre",
+      "latitude": 46.7738,
+      "longitude": -56.1815
+    },
+    {
+      "city": "T\u00f3rshavn",
+      "latitude": 62.0097,
+      "longitude": -6.7716
+    },
+    {
+      "city": "Amsterdam",
+      "latitude": 52.374,
+      "longitude": 4.8897
+    },
+    {
+      "city": "Bern",
+      "latitude": 46.9481,
+      "longitude": 7.4474
+    },
+    {
+      "city": "Vatican City",
+      "latitude": 41.9024,
+      "longitude": 12.4533
+    },
+    {
+      "city": "El Djaza\u00efr  (Algiers)",
+      "latitude": 36.7525,
+      "longitude": 3.042
+    },
+    {
+      "city": "Sofia",
+      "latitude": 42.6975,
+      "longitude": 23.3242
+    },
+    {
+      "city": "Lom\u00e9",
+      "latitude": 6.1375,
+      "longitude": 1.2123
+    },
+    {
+      "city": "Maseru",
+      "latitude": -29.3167,
+      "longitude": 27.4833
+    },
+    {
+      "city": "Harare",
+      "latitude": -17.8294,
+      "longitude": 31.0539
+    },
+    {
+      "city": "Malabo",
+      "latitude": 3.75,
+      "longitude": 8.7833
+    },
+    {
+      "city": "Ouagadougou",
+      "latitude": 12.3642,
+      "longitude": -1.5383
+    },
+    {
+      "city": "Monrovia",
+      "latitude": 6.3005,
+      "longitude": -10.7969
+    },
+    {
+      "city": "Cockburn Town",
+      "latitude": 21.4612,
+      "longitude": -71.1419
+    },
+    {
+      "city": "Washington, D.C.",
+      "latitude": 38.8951,
+      "longitude": -77.0364
+    },
+    {
+      "city": "Basseterre",
+      "latitude": 17.2948,
+      "longitude": -62.7261
+    },
+    {
+      "city": "Bridgetown",
+      "latitude": 13.1,
+      "longitude": -59.6167
+    },
+    {
+      "city": "Basse-Terre",
+      "latitude": 15.9985,
+      "longitude": -61.7255
+    },
+    {
+      "city": "Port-au-Prince",
+      "latitude": 18.5392,
+      "longitude": -72.335
+    },
+    {
+      "city": "La Paz",
+      "latitude": -16.5,
+      "longitude": -68.15
+    },
+    {
+      "city": "Bras\u00edlia",
+      "latitude": -15.7797,
+      "longitude": -47.9297
+    },
+    {
+      "city": "Stanley",
+      "latitude": -51.7012,
+      "longitude": -57.8494
+    },
+    {
+      "city": "Montevideo",
+      "latitude": -34.8335,
+      "longitude": -56.1674
+    },
+    {
+      "city": "Ottawa-Gatineau",
+      "latitude": 45.4166,
+      "longitude": -75.698
+    },
+    {
+      "city": "Lusaka",
+      "latitude": -15.4134,
+      "longitude": 28.2771
+    },
+    {
+      "city": "Mbabane",
+      "latitude": -26.3167,
+      "longitude": 31.1333
+    },
+    {
+      "city": "Maputo",
+      "latitude": -25.9653,
+      "longitude": 32.5892
+    },
+    {
+      "city": "Yaound\u00e9",
+      "latitude": 3.8667,
+      "longitude": 11.5167
+    },
+    {
+      "city": "Libreville",
+      "latitude": 0.3925,
+      "longitude": 9.4537
+    },
+    {
+      "city": "Jamestown",
+      "latitude": -15.9387,
+      "longitude": -5.7168
+    },
+    {
+      "city": "Port Louis",
+      "latitude": -20.1619,
+      "longitude": 57.4989
+    },
+    {
+      "city": "Victoria",
+      "latitude": -4.6167,
+      "longitude": 55.45
+    },
+    {
+      "city": "Mamoudzou",
+      "latitude": -12.7794,
+      "longitude": 45.2272
+    },
+    {
+      "city": "Taibei",
+      "latitude": 25.047,
+      "longitude": 121.5457
+    },
+    {
+      "city": "Ashgabat",
+      "latitude": 37.95,
+      "longitude": 58.3833
+    },
+    {
+      "city": "Ad-Dawhah (Doha)",
+      "latitude": 25.2747,
+      "longitude": 51.5245
+    },
+    {
+      "city": "Sana'a'",
+      "latitude": 15.3531,
+      "longitude": 44.2078
+    },
+    {
+      "city": "Kinshasa",
+      "latitude": -4.3276,
+      "longitude": 15.3136
+    },
+    {
+      "city": "Cotonou",
+      "latitude": 6.3654,
+      "longitude": 2.4183
+    },
+    {
+      "city": "Luanda",
+      "latitude": -8.8368,
+      "longitude": 13.2343
+    },
+    {
+      "city": "Minsk",
+      "latitude": 53.9,
+      "longitude": 27.5667
+    },
+    {
+      "city": "Gibraltar",
+      "latitude": 36.1447,
+      "longitude": -5.3526
+    },
+    {
+      "city": "Lisboa (Lisbon)",
+      "latitude": 38.7169,
+      "longitude": -9.1399
+    },
+    {
+      "city": "Bayrut (Beirut)",
+      "latitude": 33.9,
+      "longitude": 35.4833
+    },
+    {
+      "city": "Astana",
+      "latitude": 51.1801,
+      "longitude": 71.446
+    },
+    {
+      "city": "Seoul",
+      "latitude": 37.5683,
+      "longitude": 126.9778
+    },
+    {
+      "city": "Koror",
+      "latitude": 7.3426,
+      "longitude": 134.4789
+    },
+    {
+      "city": "H\u00e0 Noi",
+      "latitude": 21.0245,
+      "longitude": 105.8412
+    },
+    {
+      "city": "Thimphu",
+      "latitude": 27.4661,
+      "longitude": 89.6419
+    },
+    {
+      "city": "Singapore",
+      "latitude": 1.2897,
+      "longitude": 103.8501
+    },
+    {
+      "city": "Phnum P\u00e9nh (Phnom Penh)",
+      "latitude": 11.5625,
+      "longitude": 104.916
+    },
+    {
+      "city": "Noum\u00e9a",
+      "latitude": -22.2763,
+      "longitude": 166.4572
+    },
+    {
+      "city": "Port Vila",
+      "latitude": -17.7338,
+      "longitude": 168.3219
+    },
+    {
+      "city": "Tokelau",
+      "latitude": -9.38,
+      "longitude": -171.25
+    },
+    {
+      "city": "Apia",
+      "latitude": -13.8333,
+      "longitude": -171.7667
+    },
+    {
+      "city": "Manila",
+      "latitude": 14.6042,
+      "longitude": 120.9822
+    },
+    {
+      "city": "Dili",
+      "latitude": -8.5601,
+      "longitude": 125.5668
+    },
+    {
+      "city": "Port Moresby",
+      "latitude": -9.4431,
+      "longitude": 147.1797
+    },
+    {
+      "city": "Tarawa",
+      "latitude": 1.3272,
+      "longitude": 172.9813
+    },
+    {
+      "city": "Majuro",
+      "latitude": 7.0897,
+      "longitude": 171.3803
+    },
+    {
+      "city": "Suva",
+      "latitude": -18.1416,
+      "longitude": 178.4415
+    },
+    {
+      "city": "Saipan",
+      "latitude": 15.2123,
+      "longitude": 145.7545
+    },
+    {
+      "city": "Canberra",
+      "latitude": -35.2835,
+      "longitude": 149.1281
+    },
+    {
+      "city": "Matu-Utu",
+      "latitude": -13.2816,
+      "longitude": -176.1745
+    },
+    {
+      "city": "Alofi",
+      "latitude": -19.0585,
+      "longitude": -169.9213
+    },
+    {
+      "city": "Pago Pago",
+      "latitude": -14.2781,
+      "longitude": -170.7025
+    },
+    {
+      "city": "Rarotonga",
+      "latitude": -21.23,
+      "longitude": -159.76
+    },
+    {
+      "city": "Asunci\u00f3n",
+      "latitude": -25.3007,
+      "longitude": -57.6359
+    },
+    {
+      "city": "Buenos Aires",
+      "latitude": -34.6051,
+      "longitude": -58.4004
+    },
+    {
+      "city": "Banjul",
+      "latitude": 13.4531,
+      "longitude": -16.6794
+    },
+    {
+      "city": "Dakar",
+      "latitude": 14.6937,
+      "longitude": -17.4441
+    },
+    {
+      "city": "Bissau",
+      "latitude": 11.8636,
+      "longitude": -15.5977
+    },
+    {
+      "city": "Niamey",
+      "latitude": 13.5137,
+      "longitude": 2.1098
+    },
+    {
+      "city": "Tunis",
+      "latitude": 36.819,
+      "longitude": 10.1658
+    },
+    {
+      "city": "Tiran\u00eb (Tirana)",
+      "latitude": 41.3275,
+      "longitude": 19.8189
+    },
+    {
+      "city": "Bratislava",
+      "latitude": 48.1482,
+      "longitude": 17.1067
+    },
+    {
+      "city": "Dublin",
+      "latitude": 53.3331,
+      "longitude": -6.2489
+    },
+    {
+      "city": "St. Peter Port",
+      "latitude": 49.4598,
+      "longitude": -2.5353
+    },
+    {
+      "city": "Monaco",
+      "latitude": 43.7333,
+      "longitude": 7.4167
+    },
+    {
+      "city": "Zagreb",
+      "latitude": 45.8144,
+      "longitude": 15.978
+    },
+    {
+      "city": "Tarabulus (Tripoli)",
+      "latitude": 32.8752,
+      "longitude": 13.1875
+    },
+    {
+      "city": "Juba",
+      "latitude": 4.8517,
+      "longitude": 31.5825
+    },
+    {
+      "city": "Nairobi",
+      "latitude": -1.2833,
+      "longitude": 36.8167
+    },
+    {
+      "city": "Saint-Denis",
+      "latitude": -20.8823,
+      "longitude": 55.4504
+    },
+    {
+      "city": "Antananarivo",
+      "latitude": -18.9137,
+      "longitude": 47.5361
+    },
+    {
+      "city": "Brazzaville",
+      "latitude": -4.2658,
+      "longitude": 15.2832
+    },
+    {
+      "city": "Luxembourg",
+      "latitude": 49.6117,
+      "longitude": 6.13
+    },
+    {
+      "city": "London",
+      "latitude": 51.5085,
+      "longitude": -0.1257
+    },
+    {
+      "city": "Praha (Prague)",
+      "latitude": 50.088,
+      "longitude": 14.4208
+    },
+    {
+      "city": "Lefkosia (Nicosia)",
+      "latitude": 35.1595,
+      "longitude": 33.3669
+    },
+    {
+      "city": "Baku",
+      "latitude": 40.3777,
+      "longitude": 49.892
+    },
+    {
+      "city": "Al-Quds[East Jerusalem]",
+      "latitude": 31.7834,
+      "longitude": 35.2339
+    },
+    {
+      "city": "Lilongwe",
+      "latitude": -13.9669,
+      "longitude": 33.7873
+    },
+    {
+      "city": "Kigali",
+      "latitude": -1.9474,
+      "longitude": 30.0579
+    },
+    {
+      "city": "Kampala",
+      "latitude": 0.3163,
+      "longitude": 32.5822
+    },
+    {
+      "city": "Gaborone",
+      "latitude": -24.6545,
+      "longitude": 25.9086
+    },
+    {
+      "city": "Windhoek",
+      "latitude": -22.5594,
+      "longitude": 17.0832
+    },
+    {
+      "city": "Cape Town",
+      "latitude": -33.9258,
+      "longitude": 18.4232
+    },
+    {
+      "city": "Bujumbura",
+      "latitude": -3.3822,
+      "longitude": 29.3644
+    },
+    {
+      "city": "Moroni",
+      "latitude": -11.7022,
+      "longitude": 43.2551
+    },
+    {
+      "city": "Al-Manamah (Manama)",
+      "latitude": 26.2154,
+      "longitude": 50.5832
+    },
+    {
+      "city": "Tashkent",
+      "latitude": 41.2647,
+      "longitude": 69.2163
+    },
+    {
+      "city": "Dushanbe",
+      "latitude": 38.5358,
+      "longitude": 68.7791
+    },
+    {
+      "city": "Kathmandu",
+      "latitude": 27.7017,
+      "longitude": 85.3206
+    },
+    {
+      "city": "Delhi",
+      "latitude": 28.6667,
+      "longitude": 77.2167
+    },
+    {
+      "city": "Bishkek",
+      "latitude": 42.87,
+      "longitude": 74.59
+    },
+    {
+      "city": "Amman",
+      "latitude": 31.9552,
+      "longitude": 35.945
+    },
+    {
+      "city": "Jerusalem",
+      "latitude": 31.769,
+      "longitude": 35.2163
+    },
+    {
+      "city": "Skopje",
+      "latitude": 42.0,
+      "longitude": 21.4333
+    },
+    {
+      "city": "Moskva (Moscow)",
+      "latitude": 55.755,
+      "longitude": 37.6218
+    },
+    {
+      "city": "Kyiv (Kiev)",
+      "latitude": 50.4454,
+      "longitude": 30.5186
+    },
+    {
+      "city": "Tallinn",
+      "latitude": 59.437,
+      "longitude": 24.7535
+    },
+    {
+      "city": "Stockholm",
+      "latitude": 59.3326,
+      "longitude": 18.0649
+    },
+    {
+      "city": "Reykjav\u00edk",
+      "latitude": 64.1355,
+      "longitude": -21.8954
+    },
+    {
+      "city": "Baghdad",
+      "latitude": 33.3406,
+      "longitude": 44.4009
+    },
+    {
+      "city": "Masqat (Muscat)",
+      "latitude": 23.6139,
+      "longitude": 58.5922
+    },
+    {
+      "city": "Ankara",
+      "latitude": 39.9199,
+      "longitude": 32.8543
+    },
+    {
+      "city": "Warszawa (Warsaw)",
+      "latitude": 52.2298,
+      "longitude": 21.0118
+    },
+    {
+      "city": "Beograd (Belgrade)",
+      "latitude": 44.8176,
+      "longitude": 20.4633
+    },
+    {
+      "city": "Vilnius",
+      "latitude": 54.6892,
+      "longitude": 25.2798
+    },
+    {
+      "city": "Islamabad",
+      "latitude": 33.7035,
+      "longitude": 73.0594
+    },
+    {
+      "city": "Ar-Riyadh (Riyadh)",
+      "latitude": 24.6905,
+      "longitude": 46.7096
+    },
+    {
+      "city": "Male",
+      "latitude": 4.1748,
+      "longitude": 73.5089
+    },
+    {
+      "city": "Hong Kong",
+      "latitude": 22.2796,
+      "longitude": 114.1887
+    },
+    {
+      "city": "Palikir",
+      "latitude": 6.9174,
+      "longitude": 158.1588
+    },
+    {
+      "city": "Hag\u00e5t\u00f1a",
+      "latitude": 13.4757,
+      "longitude": 144.7489
+    },
+    {
+      "city": "P'yongyang",
+      "latitude": 39.0339,
+      "longitude": 125.7543
+    },
+    {
+      "city": "Beijing",
+      "latitude": 39.9075,
+      "longitude": 116.3972
+    },
+    {
+      "city": "Bandar Seri Begawan",
+      "latitude": 4.9403,
+      "longitude": 114.9481
+    },
+    {
+      "city": "Colombo",
+      "latitude": 6.9319,
+      "longitude": 79.8478
+    },
+    {
+      "city": "Dhaka",
+      "latitude": 23.7104,
+      "longitude": 90.4074
+    },
+    {
+      "city": "Macao",
+      "latitude": 22.2006,
+      "longitude": 113.5461
+    },
+    {
+      "city": "Kuala Lumpur",
+      "latitude": 3.1412,
+      "longitude": 101.6865
+    },
+    {
+      "city": "Vientiane",
+      "latitude": 17.9667,
+      "longitude": 102.6
+    },
+    {
+      "city": "Kabul",
+      "latitude": 34.5289,
+      "longitude": 69.1725
+    },
+    {
+      "city": "Tehran",
+      "latitude": 35.6944,
+      "longitude": 51.4215
+    },
+    {
+      "city": "Riga",
+      "latitude": 56.946,
+      "longitude": 24.1059
+    },
+    {
+      "city": "Budapest",
+      "latitude": 47.498,
+      "longitude": 19.0399
+    },
+    {
+      "city": "Douglas",
+      "latitude": 54.15,
+      "longitude": -4.4833
+    },
+    {
+      "city": "Berlin",
+      "latitude": 52.5244,
+      "longitude": 13.4105
+    },
+    {
+      "city": "Madrid",
+      "latitude": 40.4165,
+      "longitude": -3.7026
+    },
+    {
+      "city": "Paris",
+      "latitude": 48.8534,
+      "longitude": 2.3488
+    },
+    {
+      "city": "Vaduz",
+      "latitude": 47.1415,
+      "longitude": 9.5215
+    },
+    {
+      "city": "Roma (Rome)",
+      "latitude": 41.8947,
+      "longitude": 12.4811
+    },
+    {
+      "city": "Wien (Vienna)",
+      "latitude": 48.2064,
+      "longitude": 16.3707
+    },
+    {
+      "city": "Dimashq (Damascus)",
+      "latitude": 33.5086,
+      "longitude": 36.3084
+    },
+    {
+      "city": "Al-Qahirah (Cairo)",
+      "latitude": 30.0392,
+      "longitude": 31.2394
+    },
+    {
+      "city": "Podgorica",
+      "latitude": 42.4411,
+      "longitude": 19.2636
+    },
+    {
+      "city": "Ath\u00ednai (Athens)",
+      "latitude": 37.9534,
+      "longitude": 23.749
+    },
+    {
+      "city": "Sarajevo",
+      "latitude": 43.8486,
+      "longitude": 18.3564
+    },
+    {
+      "city": "Ljubljana",
+      "latitude": 46.0511,
+      "longitude": 14.5051
+    },
+    {
+      "city": "Valletta",
+      "latitude": 35.8997,
+      "longitude": 14.5147
+    },
+    {
+      "city": "San Marino",
+      "latitude": 43.9333,
+      "longitude": 12.45
+    }
+  ]
+}

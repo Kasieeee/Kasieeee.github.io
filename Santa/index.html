@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Santa's Route – Cesium</title>
+
+  <script src="https://cesium.com/downloads/cesiumjs/releases/1.114/Build/Cesium/Cesium.js"></script>
+  <link
+    href="https://cesium.com/downloads/cesiumjs/releases/1.114/Build/Cesium/Widgets/widgets.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    html, body, #cesiumContainer {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    #searchContainer {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 1000;
+      background: rgba(0,0,0,0.5);
+      padding: 8px;
+      border-radius: 5px;
+      color: white;
+    }
+
+    #infoBox {
+      position: absolute;
+      bottom: 10px;
+      left: 10px;
+      z-index: 1000;
+      background: rgba(0,0,0,0.7);
+      padding: 10px;
+      border-radius: 5px;
+      color: white;
+      max-width: 300px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+<div id="cesiumContainer"></div>
+
+<div id="searchContainer">
+  <input id="citySearch" type="text" placeholder="Search city..." style="padding:4px;"/>
+  <button id="searchButton">Go</button>
+</div>
+
+<div id="infoBox">Click a city or search to see previous and next stops.</div>
+
+<script>
+Cesium.Ion.defaultAccessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJkODU5ZmE1Ni1mZmRkLTRiYzktOGVlZS05NDM4NTljMGJhMjgiLCJpZCI6MzczMzA5LCJpYXQiOjE3NjY5NjAyOTZ9.hbRftLpCNTKxBasK4TAiRKUVDH9Jlw7kBVcISEqiJpI";
+
+const viewer = new Cesium.Viewer("cesiumContainer", {
+  animation: true, // enable animation
+  timeline: true,
+  baseLayerPicker: true
+});
+
+let routeData = [];
+const cityEntities = {};
+
+fetch("route.json")
+  .then(res => res.json())
+  .then(data => {
+    routeData = data.route;
+
+    const positions = routeData.map(p =>
+      Cesium.Cartesian3.fromDegrees(p.longitude, p.latitude)
+    );
+
+    // Draw polyline
+    viewer.entities.add({
+      polyline: {
+        positions,
+        width: 2,
+        material: Cesium.Color.RED
+      }
+    });
+
+    // Draw cities
+    routeData.forEach((stop, i) => {
+      const entity = viewer.entities.add({
+        id: stop.city,
+        position: Cesium.Cartesian3.fromDegrees(stop.longitude, stop.latitude),
+        point: { pixelSize: 8, color: Cesium.Color.WHITE },
+        label: {
+          text: stop.city,
+          font: "14px sans-serif",
+          fillColor: Cesium.Color.WHITE,
+          outlineColor: Cesium.Color.BLACK,
+          outlineWidth: 3,
+          pixelOffset: new Cesium.Cartesian2(0, -20)
+        }
+      });
+      cityEntities[stop.city.toLowerCase()] = { index: i, entity: entity };
+    });
+
+    viewer.zoomTo(viewer.entities);
+
+    // Click handler
+    const handler = new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas);
+    handler.setInputAction(function(click) {
+      const picked = viewer.scene.pick(click.position);
+      if (Cesium.defined(picked) && picked.id && picked.id.id) {
+        const cityName = picked.id.id;
+        showPrevNext(cityName);
+      }
+    }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
+
+    // ---- SANTA ANIMATION ----
+    const startTime = Cesium.JulianDate.now();
+    const totalSeconds = 30; // duration of one loop
+
+    const santaPosition = new Cesium.SampledPositionProperty();
+    positions.forEach((pos, i) => {
+      const time = Cesium.JulianDate.addSeconds(
+        startTime,
+        i * (totalSeconds / positions.length),
+        new Cesium.JulianDate()
+      );
+      santaPosition.addSample(time, pos);
+    });
+    // Close the loop by returning to the first position
+    const loopTime = Cesium.JulianDate.addSeconds(startTime, totalSeconds, new Cesium.JulianDate());
+    santaPosition.addSample(loopTime, positions[0]);
+
+    // Create Santa entity
+    const santa = viewer.entities.add({
+      position: santaPosition,
+      orientation: new Cesium.VelocityOrientationProperty(santaPosition),
+      cylinder: {
+        length: 300000.0,
+        topRadius: 0.0,
+        bottomRadius: 100000.0,
+        material: Cesium.Color.RED
+      },
+      label: {
+        text: "🎅 Santa",
+        font: "16px sans-serif",
+        fillColor: Cesium.Color.YELLOW,
+        outlineColor: Cesium.Color.BLACK,
+        outlineWidth: 2,
+        pixelOffset: new Cesium.Cartesian2(0, 30)
+      }
+    });
+
+    // Configure clock for looping animation
+    viewer.clock.startTime = startTime.clone();
+    viewer.clock.stopTime = Cesium.JulianDate.addSeconds(startTime, totalSeconds, new Cesium.JulianDate());
+    viewer.clock.currentTime = startTime.clone();
+    viewer.clock.clockRange = Cesium.ClockRange.LOOP_STOP; // loop animation
+    viewer.clock.multiplier = 1;
+    viewer.clock.shouldAnimate = true;
+
+    // Camera follows Santa
+    viewer.trackedEntity = santa;
+
+  })
+  .catch(console.error);
+
+// Info box function
+function showPrevNext(cityName) {
+  const cityKey = cityName.toLowerCase();
+  if (!(cityKey in cityEntities)) return;
+
+  const index = cityEntities[cityKey].index;
+  const prev = index > 0 ? routeData[index-1].city : routeData[routeData.length-1].city;
+  const next = index < routeData.length - 1 ? routeData[index+1].city : routeData[0].city;
+
+  document.getElementById("infoBox").innerHTML = `
+    <b>${routeData[index].city}</b><br/>
+    Previous Stop: ${prev}<br/>
+    Next Stop: ${next}
+  `;
+
+  viewer.flyTo(cityEntities[cityKey].entity, { duration: 1.5 });
+}
+
+// Search functionality
+document.getElementById("searchButton").addEventListener("click", () => {
+  const searchValue = document.getElementById("citySearch").value.toLowerCase();
+  if (searchValue in cityEntities) {
+    showPrevNext(cityEntities[searchValue].entity.id);
+  } else {
+    alert("City not found in route!");
+  }
+});
+
+</script>
+</body>
+</html>
